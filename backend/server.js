@@ -9,18 +9,9 @@ export const instance = new Razorpay({
     key_secret: process.env.RAZORPAY_KEY_SECRET
  })
 
- const processPayment =(req,res)=>{
- res.status(200).json({
-        success:true
-        
-    })
 
- }
-//hfhjvhjgjhg
+
    
-
-
- app.post("/payment/process",processPayment);
 
 
 app.listen(process.env.PORT, () => {
