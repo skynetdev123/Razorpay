@@ -1,9 +1,22 @@
 import express from "express";
-import payment from "./routes/productroutes.js";
+import router from "./routes/productroutes.js";
+import dotenv from "dotenv";
+import Razorpay from "razorpay";
 
 
 const app = express();
+app.use(express.urlencoded({extended:true}));
+app.use(express.json());
+app.use("/api/v1",router);
 
-app.use("/api/v1",payment);
+
+
+dotenv.config({ path: "backend/.env" });
+
+export const instance = new Razorpay({ 
+    key_id: process.env.RAZORPAY_KEY_ID, 
+    key_secret: process.env.RAZORPAY_KEY_SECRET
+ })
+
 
 export default app;
