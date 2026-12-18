@@ -1,0 +1,33 @@
+.payment-success-container {
+  display: flex;
+  
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #f9f9f9;
+}
+
+.payment-success-card {
+  background-color: #fff;
+  padding: 20px 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.payment-success-title{
+  font-size: 2rem;
+  color: #28a745;
+  margin-bottom: 10px;
+}
+.payment-success-message{
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+.payment-success-reference{
+  font-size: 1rem;
+  color: #333;
+  background-color: #f1f1f1;
+  padding: 10px;
+  border-radius: 5px;
+}
