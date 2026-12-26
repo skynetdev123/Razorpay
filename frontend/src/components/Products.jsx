@@ -1,6 +1,10 @@
 import React from 'react'
 import "../styles/Products.css";
 import axios from 'axios';  
+import Jacket from "../assets/Jacket.webp";
+import Bag from "../assets/Bag.avif";
+import Headphones from "../assets/Headphones.jpeg";
+import Jeans from "../assets/Jeans.webp";
 
 const product = ({ data }) => {
 
